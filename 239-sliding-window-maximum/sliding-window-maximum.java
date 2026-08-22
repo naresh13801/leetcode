@@ -10,7 +10,7 @@ class Solution {
             while(!d.isEmpty()&& nums[d.peekLast()]<=nums[i]){
                 d.pollLast();
             }
-            if(!d.isEmpty()&&i-k==d.peekFirst()){
+            if(!d.isEmpty()&&i-k>=d.peekFirst()){
                 d.pollFirst();
             }
 
